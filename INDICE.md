@@ -1210,6 +1210,7 @@
 - [Art. 1199.](art-1199.md)
 - [Art. 1200.](art-1200.md)
 - [Art. 1201.](art-1201.md)
+- [Art. 1201-bis.](art-1201-bis.md)
 - [Art. 1202.](art-1202.md)
 - [Art. 1203.](art-1203.md)
 - [Art. 1204.](art-1204.md)

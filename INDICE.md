@@ -49,6 +49,7 @@
 - [Art. 43.](art-0043.md)
 - [Art. 44.](art-0044.md)
 - [Art. 45.](art-0045.md)
+- [Art. 45-bis.](art-0045-bis.md)
 - [Art. 46.](art-0046.md)
 - [Art. 47.](art-0047.md)
 - [Art. 48.](art-0048.md)

@@ -1086,6 +1086,8 @@
 - [Art. 1081.](art-1081.md)
 - [Art. 1082.](art-1082.md)
 - [Art. 1083.](art-1083.md)
+- [Art. 1083-bis.](art-1083-bis.md)
+- [Art. 1083-ter.](art-1083-ter.md)
 - [Art. 1084.](art-1084.md)
 - [Art. 1085.](art-1085.md)
 - [Art. 1086.](art-1086.md)

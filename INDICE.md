@@ -220,7 +220,6 @@
 - [Art. 214.](art-0214.md)
 - [Art. 215.](art-0215.md)
 - [Art. 216.](art-0216.md)
-- [Art. 217.](art-0217.md)
 - [Art. 218.](art-0218.md)
 - [Art. 219.](art-0219.md)
 - [Art. 220.](art-0220.md)

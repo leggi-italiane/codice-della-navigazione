@@ -838,7 +838,6 @@
 - [Art. 830.](art-0830.md)
 - [Art. 831.](art-0831.md)
 - [Art. 832.](art-0832.md)
-- [Art. 833.](art-0833.md)
 - [Art. 834.](art-0834.md)
 - [Art. 835.](art-0835.md)
 - [Art. 836.](art-0836.md)

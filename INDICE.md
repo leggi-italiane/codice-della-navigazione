@@ -176,6 +176,7 @@
 - [Art. 170.](art-0170.md)
 - [Art. 171.](art-0171.md)
 - [Art. 172.](art-0172.md)
+- [Art. 172-bis.](art-0172-bis.md)
 - [Art. 173.](art-0173.md)
 - [Art. 174.](art-0174.md)
 - [Art. 175.](art-0175.md)

@@ -126,8 +126,6 @@
 - [Art. 122.](art-0122.md)
 - [Art. 123.](art-0123.md)
 - [Art. 124.](art-0124.md)
-- [Art. 125.](art-0125.md)
-- [Art. 126.](art-0126.md)
 - [Art. 127.](art-0127.md)
 - [Art. 128.](art-0128.md)
 - [Art. 129.](art-0129.md)

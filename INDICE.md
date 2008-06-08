@@ -285,6 +285,7 @@
 - [Art. 290.](art-0290.md)
 - [Art. 291.](art-0291.md)
 - [Art. 292.](art-0292.md)
+- [Art. 292-bis.](art-0292-bis.md)
 - [Art. 293.](art-0293.md)
 - [Art. 294.](art-0294.md)
 - [Art. 295.](art-0295.md)

@@ -727,6 +727,7 @@
 - [Art. 731.](art-0731.md)
 - [Art. 732.](art-0732.md)
 - [Art. 733.](art-0733.md)
+- [Art. 733-bis.](art-0733-bis.md)
 - [Art. 734.](art-0734.md)
 - [Art. 735.](art-0735.md)
 - [Art. 736.](art-0736.md)

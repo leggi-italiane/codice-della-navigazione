@@ -93,7 +93,6 @@
 - [Art. 86.](art-0086.md)
 - [Art. 87.](art-0087.md)
 - [Art. 88.](art-0088.md)
-- [Art. 89.](art-0089.md)
 - [Art. 90.](art-0090.md)
 - [Art. 91.](art-0091.md)
 - [Art. 92.](art-0092.md)

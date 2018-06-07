@@ -340,6 +340,7 @@
 - [Art. 345.](art-0345.md)
 - [Art. 346.](art-0346.md)
 - [Art. 347.](art-0347.md)
+- [Art. 347-bis](art-0347-bis.md)
 - [Art. 348.](art-0348.md)
 - [Art. 349.](art-0349.md)
 - [Art. 350.](art-0350.md)
